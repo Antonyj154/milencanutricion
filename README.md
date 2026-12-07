@@ -6,13 +6,14 @@ Sitio web estático (HTML5 + CSS3 + JavaScript vanilla) de **Milenca Nutrición*
 
 ```
 /
-├── index.html          Inicio (Quién soy, enfoque, Meta Reset, planes, modalidades, agenda, Instagram)
+├── index.html          Inicio (Quién soy, enfoque, Meta Reset, planes, modalidades, agenda, Instagram, testimonios)
 ├── ebooks.html         Catálogo de ebooks (se genera desde js/ebooks.js)
 ├── contacto.html       Contacto, formulario -> WhatsApp y agenda
 ├── .nojekyll           Indica a GitHub Pages que publique los archivos tal cual
 ├── css/styles.css      Estilos (colores, tipografías, componentes, responsive)
 ├── js/config.js        ⚙️ CONFIGURACIÓN CENTRAL (WhatsApp, Instagram, calendario, dirección, mensajes)
 ├── js/main.js          Menú móvil, enlaces dinámicos, animaciones, formulario
+├── js/testimonios.js   Modal «Leer historia completa» (el texto está en index.html)
 ├── js/ebooks.js        📚 Lista de ebooks (agregar / editar productos aquí)
 └── assets/
     ├── images/         Todas las fotos y el logo (ver tabla abajo)
@@ -41,6 +42,8 @@ Todas las imágenes del sitio son archivos dentro de `assets/`. El nombre indica
 | `inicio-metareset-recetario.webp` | Portada del recetario de regalo en la tarjeta de Meta Reset | Vertical (portada) |
 | `inicio-instagram-1.webp`, `-2.webp`, `-3.webp` | Miniaturas de las 3 publicaciones de «Sígueme en Instagram» | Verticales 4:5 (ej. 720 × 900 px) |
 | `inicio-cierre.webp` | Foto del bloque final «Empieza a construir…» | 1200 px |
+| `inicio-testimonio-maria-gracia-600.webp`, `-1200.webp` | Foto de Maria Gracia Polit en Testimonios (las dos entran en el `srcset`, proporción 3:4) | 600 y 1200 px de ancho |
+| `inicio-testimonio-melanie-600.webp`, `-702.webp` | Foto de Melanie Yánez en Testimonios (las dos entran en el `srcset`, 3:4, recorte al rostro) | 600 px y el ancho nativo del recorte |
 | `ebooks-encabezado.webp` | Foto del encabezado de Ebooks, a la derecha del título | Vertical, 900 px de ancho |
 | `ebooks-proximamente.webp` | Foto del bloque «Próximamente» | 1200 px |
 | `ebooks-recetario.webp` | Portada del recetario antiinflamatorio en Ebooks | Vertical (portada) |
