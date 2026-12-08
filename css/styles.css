@@ -571,9 +571,9 @@ button, input, select, textarea { font: inherit; color: inherit; }
   padding: 1.35rem 1.2rem 1.3rem;
   box-shadow: var(--shadow-soft);
 }
-.testi-card__top { display: flex; align-items: center; gap: .9rem; }
+.testi-card__top { display: flex; align-items: center; gap: 1rem; }
 .testi-card__photo {
-  width: 84px;
+  width: 7.5rem;
   aspect-ratio: 3 / 4;
   height: auto;
   flex: none;
@@ -599,6 +599,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
     padding: 2.2rem 2.4rem;
   }
   .testi-featured__photo { width: 100%; margin: 0; }
+  .testi-card__photo { width: 8.75rem; }
   .testi__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.15rem; }
   .testi__grid:has(> :only-child) {
     grid-template-columns: minmax(0, 36rem);
