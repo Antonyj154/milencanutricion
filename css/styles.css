@@ -580,6 +580,13 @@ button, input, select, textarea { font: inherit; color: inherit; }
   border-radius: var(--radius);
   object-fit: cover;
 }
+/* Ilustración circular: el círculo entero, del mismo ancho que la foto de al lado. */
+.testi-card__photo--circle {
+  aspect-ratio: 1 / 1;
+  border-radius: 50%;
+  object-fit: contain;
+  background: transparent;
+}
 .testi-card .testi-quote { font-size: 1.12rem; flex: 1; }
 .testi-card .btn { align-self: flex-start; }
 .testi__note {
