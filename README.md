@@ -44,6 +44,7 @@ Todas las imágenes del sitio son archivos dentro de `assets/`. El nombre indica
 | `inicio-cierre.webp` | Foto del bloque final «Empieza a construir…» | 1200 px |
 | `inicio-testimonio-maria-gracia-600.webp`, `-1200.webp` | Foto de Maria Gracia Polit en Testimonios (las dos entran en el `srcset`, proporción 3:4) | 600 y 1200 px de ancho |
 | `inicio-testimonio-melanie-405.webp`, `-540.webp` | Foto de Melanie Yánez en Testimonios (las dos entran en el `srcset`, 3:4, recorte a cabeza y hombros) | 405 y 540 px de ancho |
+| `inicio-testimonio-kerly-600.webp`, `-720.webp` | Foto de Kerly Suárez Arteaga en Testimonios (las dos entran en el `srcset`, 3:4, cabeza y hombros) | 600 y 720 px de ancho |
 | `ebooks-encabezado.webp` | Foto del encabezado de Ebooks, a la derecha del título | Vertical, 900 px de ancho |
 | `ebooks-proximamente.webp` | Foto del bloque «Próximamente» | 1200 px |
 | `ebooks-recetario.webp` | Portada del recetario antiinflamatorio en Ebooks | Vertical (portada) |

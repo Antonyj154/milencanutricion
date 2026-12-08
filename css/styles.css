@@ -590,7 +590,10 @@ button, input, select, textarea { font: inherit; color: inherit; }
   max-width: 46rem;
 }
 
-/* Una sola tarjeta se centra; con dos o más, la grilla reparte columnas. */
+/* Dos columnas desde tablet; en celular las tarjetas se apilan. */
+@media (min-width: 768px) {
+  .testi__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.15rem; }
+}
 @media (min-width: 800px) {
   .testi-featured {
     grid-template-columns: 240px 1fr;
@@ -600,11 +603,6 @@ button, input, select, textarea { font: inherit; color: inherit; }
   }
   .testi-featured__photo { width: 100%; margin: 0; }
   .testi-card__photo { width: 8.75rem; }
-  .testi__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.15rem; }
-  .testi__grid:has(> :only-child) {
-    grid-template-columns: minmax(0, 36rem);
-    justify-content: center;
-  }
 }
 
 /* Modal «Leer historia completa» */

@@ -559,7 +559,7 @@
        1. Copia el <article class="testi-card">.
        2. Cambia data-story, la foto (src, srcset, alt y data-face),
           el nombre (.who__name), el extracto y el <template> con el texto completo.
-       Con una sola tarjeta la grilla se centra; con dos o más se reparte en columnas.
+       Desde 768px la grilla es de dos columnas; en celular las tarjetas se apilan.
        El destacado usa el mismo data-story + <template>. El modal lee esos datos.
   -->
   <section class="section section--sage testi" id="testimonios" aria-labelledby="testimonios-title">
@@ -614,6 +614,26 @@
             <p>Hola Nutri cómo esta!</p>
             <p>Solo pasaba por aquí para decirle que gracias porque el plan me ha disminuido bastante los gases, ya no estoy con dolores de barriga como antes, y me ha sentado muy bien, aún sigo aprendiendo de todo eso, y también he bajado de peso junto con el ejercicio. Así que solo quería decirle que gracias infinitas. 🩵💕</p>
             <p>Después quisiera mejorar mi cuerpo, hacer un recomposición corporal pero aún no, quiero estar un poco más con el plan</p>
+          </template>
+        </article>
+        <article class="testi-card reveal" data-delay="2" data-story="kerly-suarez">
+          <div class="testi-card__top">
+            <!-- ✏️ Foto 3:4, cabeza y hombros, por encima del escote: inicio-testimonio-kerly-600.webp y -720.webp. -->
+            <img class="testi-card__photo" src="assets/images/inicio-testimonio-kerly-600.webp"
+                 srcset="assets/images/inicio-testimonio-kerly-600.webp 600w, assets/images/inicio-testimonio-kerly-720.webp 720w"
+                 sizes="(min-width: 800px) 140px, 120px"
+                 width="600" height="800" loading="lazy" decoding="async"
+                 alt="Foto de Kerly Suárez Arteaga, paciente de Milenca Nutrición"
+                 data-face="center 65%">
+            <div class="testi-who">
+              <strong class="who__name">Kerly Suárez Arteaga</strong>
+              <span class="who__meta">Paciente de Milenca Nutrición</span>
+            </div>
+          </div>
+          <blockquote class="testi-quote">Quiero agradecerte por toda tu ayuda y siempre estar pendiente! Definitivamente eres la mejor nutri 🫶🏼🫶🏼</blockquote>
+          <button class="btn btn--ghost btn--sm" type="button" data-open-story aria-haspopup="dialog" aria-controls="historia">Leer historia completa</button>
+          <template>
+            <p>Hola Milenca buenas noches estoy súper agradecida contigo por todos los cambios que he visto y logrado en estos 3 meses han sido maravillosos y muy notorios me siento con más energía y muchísimo más desinflamada y la pérdida de peso que se nota demasiado, quiero agradecerte por toda tu ayuda y siempre estar pendiente ! Definitivamente eres la mejor nutri 🫶🏼🫶🏼</p>
           </template>
         </article>
       </div>
