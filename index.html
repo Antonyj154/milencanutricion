@@ -57,6 +57,7 @@
   <script>document.documentElement.classList.add("js");</script>
   <script src="js/config.js" defer></script>
   <script src="js/main.js" defer></script>
+  <script src="js/testimonios.js" defer></script>
 </head><body>
 <svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
   <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.91-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.18-1.41-.08-.13-.27-.2-.57-.35zm-5.42 7.4h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.89 6.99c0 5.45-4.44 9.88-9.88 9.88zm8.41-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.89a11.82 11.82 0 0 0-3.48-8.41z"/></symbol>
@@ -553,6 +554,94 @@
     </div>
   </section>
 
+  <!-- ===================== TESTIMONIOS =====================
+       Para agregar otra historia en la grilla:
+       1. Copia el <article class="testi-card">.
+       2. Cambia data-story, la foto (src, srcset, alt y data-face),
+          el nombre (.who__name), el extracto y el <template> con el texto completo.
+       Desde 768px la grilla es de dos columnas; en celular las tarjetas se apilan.
+       El destacado usa el mismo data-story + <template>. El modal lee esos datos.
+  -->
+  <section class="section section--sage testi" id="testimonios" aria-labelledby="testimonios-title">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">Testimonios</p>
+        <h2 id="testimonios-title">Lo que dicen mis pacientes</h2>
+      </div>
+
+      <article class="testi-featured reveal" data-story="maria-gracia-polit">
+        <!-- ✏️ Foto 3:4: assets/images/inicio-testimonio-maria-gracia-600.webp y -1200.webp -->
+        <img class="testi-featured__photo" src="assets/images/inicio-testimonio-maria-gracia-600.webp"
+             srcset="assets/images/inicio-testimonio-maria-gracia-600.webp 600w, assets/images/inicio-testimonio-maria-gracia-1200.webp 1200w"
+             sizes="(min-width: 800px) 240px, 188px"
+             width="600" height="800" loading="lazy" decoding="async"
+             alt="Foto de Maria Gracia Polit, paciente de Milenca Nutrición"
+             data-face="center 40%">
+        <div class="testi-featured__body">
+          <blockquote class="testi-quote">Hoy no solo veo cambios físicos, también siento que mi relación con la comida ha cambiado muchísimo. Ya no me da miedo comer, ya no siento culpa cuando lo hago y he aprendido a disfrutar el proceso sin vivirlo como un sacrificio.</blockquote>
+          <div class="testi-who">
+            <strong class="who__name">Maria Gracia Polit</strong>
+            <span class="who__meta">Paciente de Milenca Nutrición</span>
+          </div>
+          <button class="btn btn--primary btn--sm" type="button" data-open-story aria-haspopup="dialog" aria-controls="historia">Leer historia completa</button>
+        </div>
+        <template>
+          <p>Mileeeee 🫶🏼 Quiero que veas la diferencia entre la persona que llegó a ti y la que soy hoy. ¡Se nota muchísimo el cambio! Hasta mi carita se ve más delgadita. 🥹❤️</p>
+          <p>Gracias por guiarme en este proceso, por no soltarme y, sobre todo, por ayudarme a dejar atrás esos miedos de pensar que no iba a poder bajar de peso porque ya había pasado por esto tantas veces.</p>
+          <p>Hoy no solo veo cambios físicos, también siento que mi relación con la comida ha cambiado muchísimo. Ya no me da miedo comer, ya no siento culpa cuando lo hago y he aprendido a disfrutar el proceso sin vivirlo como un sacrificio. Todo se ha vuelto mucho más fácil y llevadero.</p>
+          <p>Gracias por creer en mí, incluso en esos momentos en los que yo misma dudaba. Bendito el día en que llegué a ti, porque sin duda escogí a la mejor. ¡Qué bonito es sentir que esta vez estoy viviendo el proceso de una manera diferente! 🫶🏼🫶🏼<br>Gracias mi nutri❤️</p>
+        </template>
+      </article>
+
+      <div class="testi__grid">
+        <article class="testi-card reveal" data-delay="1" data-story="melanie-yanez">
+          <div class="testi-card__top">
+            <!-- ✏️ Foto 3:4, recorte a cabeza y hombros: inicio-testimonio-melanie-405.webp y -540.webp. data-face encuadra el círculo del modal. -->
+            <img class="testi-card__photo" src="assets/images/inicio-testimonio-melanie-540.webp"
+                 srcset="assets/images/inicio-testimonio-melanie-405.webp 405w, assets/images/inicio-testimonio-melanie-540.webp 540w"
+                 sizes="(min-width: 800px) 140px, 120px"
+                 width="540" height="720" loading="lazy" decoding="async"
+                 alt="Foto de Melanie Yánez, paciente de Milenca Nutrición"
+                 data-face="center 46%">
+            <div class="testi-who">
+              <strong class="who__name">Melanie Yánez</strong>
+              <span class="who__meta">Paciente de Milenca Nutrición</span>
+            </div>
+          </div>
+          <blockquote class="testi-quote">El plan me ha sentado muy bien, aún sigo aprendiendo de todo eso. Así que solo quería decirle que gracias infinitas. 🩵💕</blockquote>
+          <button class="btn btn--ghost btn--sm" type="button" data-open-story aria-haspopup="dialog" aria-controls="historia">Leer historia completa</button>
+          <template>
+            <p>Hola Nutri cómo esta!</p>
+            <p>Solo pasaba por aquí para decirle que gracias porque el plan me ha disminuido bastante los gases, ya no estoy con dolores de barriga como antes, y me ha sentado muy bien, aún sigo aprendiendo de todo eso, y también he bajado de peso junto con el ejercicio. Así que solo quería decirle que gracias infinitas. 🩵💕</p>
+            <p>Después quisiera mejorar mi cuerpo, hacer un recomposición corporal pero aún no, quiero estar un poco más con el plan</p>
+          </template>
+        </article>
+        <article class="testi-card reveal" data-delay="2" data-story="kerly-suarez">
+          <div class="testi-card__top">
+            <!-- ✏️ Foto 3:4, cabeza y hombros, por encima del escote: inicio-testimonio-kerly-600.webp y -720.webp. -->
+            <img class="testi-card__photo" src="assets/images/inicio-testimonio-kerly-600.webp"
+                 srcset="assets/images/inicio-testimonio-kerly-600.webp 600w, assets/images/inicio-testimonio-kerly-720.webp 720w"
+                 sizes="(min-width: 800px) 140px, 120px"
+                 width="600" height="800" loading="lazy" decoding="async"
+                 alt="Foto de Kerly Suárez Arteaga, paciente de Milenca Nutrición"
+                 data-face="center 65%">
+            <div class="testi-who">
+              <strong class="who__name">Kerly Suárez Arteaga</strong>
+              <span class="who__meta">Paciente de Milenca Nutrición</span>
+            </div>
+          </div>
+          <blockquote class="testi-quote">Quiero agradecerte por toda tu ayuda y siempre estar pendiente! Definitivamente eres la mejor nutri 🫶🏼🫶🏼</blockquote>
+          <button class="btn btn--ghost btn--sm" type="button" data-open-story aria-haspopup="dialog" aria-controls="historia">Leer historia completa</button>
+          <template>
+            <p>Hola Milenca buenas noches estoy súper agradecida contigo por todos los cambios que he visto y logrado en estos 3 meses han sido maravillosos y muy notorios me siento con más energía y muchísimo más desinflamada y la pérdida de peso que se nota demasiado, quiero agradecerte por toda tu ayuda y siempre estar pendiente ! Definitivamente eres la mejor nutri 🫶🏼🫶🏼</p>
+          </template>
+        </article>
+      </div>
+
+      <p class="testi__note">Testimonios compartidos con autorización. Los resultados varían de persona a persona.</p>
+    </div>
+  </section>
+
   <!-- ===================== CTA FINAL ===================== -->
   <section class="cta-final" aria-labelledby="cta-title">
     <div class="container">
@@ -626,6 +715,26 @@
     </div>
   </div>
 </footer>
+
+<dialog class="story-modal" id="historia" aria-labelledby="historia-titulo">
+  <div class="story-modal__bar">
+    <p class="eyebrow">Historia completa</p>
+    <button class="story-modal__close" type="button" id="historia-cerrar" aria-label="Cerrar">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+  </div>
+  <div class="story-modal__body" id="historia-cuerpo" tabindex="0" role="region" aria-label="Texto de la historia">
+    <div class="story-modal__who">
+      <img class="story-modal__photo" id="historia-foto" alt="" width="96" height="96" decoding="async" aria-hidden="true">
+      <div class="testi-who">
+        <strong id="historia-titulo"></strong>
+        <span id="historia-meta">Paciente de Milenca Nutrición</span>
+      </div>
+    </div>
+    <div class="story-modal__text" id="historia-texto"></div>
+    <p class="story-modal__note">Testimonios compartidos con autorización. Los resultados varían de persona a persona.</p>
+  </div>
+</dialog>
 
 <a class="wa-float" href="contacto.html" data-wa="general" aria-label="Escribir a Milenca Nutrición por WhatsApp (se abre en una nueva pestaña)">
   <svg class="icon" aria-hidden="true"><use href="#i-wa"/></svg>
